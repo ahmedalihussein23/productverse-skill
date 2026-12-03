@@ -19,7 +19,7 @@ HyperFrames publishes an HTML-native video renderer with Three.js and other anim
 | Target | Status |
 |---|---|
 | Agent Skills format | Metadata validated locally |
-| skills CLI | Public install awaits batch release |
+| skills CLI | Public Skills CLI install tested for Codex file placement; runtime behavior inside a live agent was not tested. |
 | Codex / Claude Code / Cursor / Copilot / Gemini CLI | Portable instructions; specific runtime behavior not tested |
 | Demo | Direct WebGL 1 API; JavaScript syntax and structure tests included; browser rendering not yet exercised here |
 | Three.js / React Three Fiber | Skill may guide projects already using them; no bundled sample or runtime compatibility claim |
