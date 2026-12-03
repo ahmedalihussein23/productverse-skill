@@ -24,7 +24,9 @@ def main():
             page.on("console", lambda m: errors.append(m.text) if m.type == "error" else None)
             page.goto(f"http://127.0.0.1:{server.server_port}/demo/index.html", wait_until="load")
             assert page.locator("h1").count() == 1
-            assert page.locator("button").count() >= 3
+            assert page.locator("button").count() >= 2
+            assert page.locator("#model option").count() == 3
+            assert page.locator("canvas#viewer").count() == 1
             output = ROOT / "artifacts" / "screenshots"; output.mkdir(parents=True, exist_ok=True)
             for width, height, label in [(1440, 900, "desktop"), (768, 1024, "tablet"), (390, 844, "mobile")]:
                 page.set_viewport_size({"width": width, "height": height})
